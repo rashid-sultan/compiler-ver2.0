@@ -1,0 +1,21 @@
+program factorial(input, output);
+var
+    n, result : integer;
+
+function fact(num : integer) : integer;
+var
+    temp : integer;
+{
+    if num <= 1 then
+        fact := 1
+    else
+    {
+        temp := num - 1;
+        fact := num * fact(temp);
+    }
+}
+
+{
+    n := 5;
+    result := fact(n);
+}

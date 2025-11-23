@@ -1,0 +1,37 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+
+# Output files
+output/*.txt
+*.txt
+!tests/*.txt
+!README*.txt
+
+# IDE files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+
+# Legacy Visual Studio files
+*.ncb
+*.opt
+*.plg
+*.dsp
+*.dsw
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
